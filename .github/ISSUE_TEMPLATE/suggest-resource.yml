@@ -1,0 +1,59 @@
+name: Suggest a resource
+description: Propose a tool, guide, or workflow for the list
+title: "[Suggest] "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: e.g. tmux
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Suggested section
+      options:
+        - Terminal & Linux Environments
+        - iOS & Cross-Platform Shells
+        - SSH & Remote Development
+        - Terminal Workflow
+        - Code Editors & IDEs
+        - Browser & Cloud IDEs
+        - AI & Productivity
+        - Frontend Frameworks & Tooling
+        - Package Managers & Runtimes
+        - Database & Backend BaaS
+        - Testing & Debugging
+        - Deployment & Hosting
+        - Guides & Learning
+        - Communities
+        - Other / new section
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line description
+      description: How does this help mobile full-stack web development?
+      placeholder: "tmux - Terminal multiplexer for keeping dev servers alive when switching apps."
+    validations:
+      required: true
+
+  - type: textarea
+    id: mobile-tested
+    attributes:
+      label: Mobile-tested (optional)
+      description: Device, OS, and setup where you verified it works
+      placeholder: e.g. Pixel 8, Termux, Node 22

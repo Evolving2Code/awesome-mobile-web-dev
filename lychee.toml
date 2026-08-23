@@ -1,0 +1,2 @@
+# Reddit often blocks automated link checkers; the community link is stable.
+exclude = ["https://www.reddit.com/r/termux/"]
