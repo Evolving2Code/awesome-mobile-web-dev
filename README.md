@@ -42,6 +42,7 @@ Building production-ready software doesn't require a heavy desktop setup. This l
 ## SSH & Remote Development
 
 *   [ConnectBot](https://github.com/connectbot/connectbot) - Open-source SSH client for Android—pair with `tmux` on a VPS or home server for a stable full-stack dev session that survives app switches.
+*   [Mobile SSH](https://mobile-ssh.github.io/docs/port-forwarding/#common-examples) - SSH client for Android and iOS that forwards a remote development server to the phone’s loopback address for browser previews.
 *   [Tailscale](https://tailscale.com/) - Zero-config mesh VPN that makes SSHing into your home server or VPS from a phone painless without exposing ports publicly.
 *   [Termius](https://termius.com/) - Polished cross-platform SSH client with SFTP, snippet sync, and team vaults—popular for mobile-to-server workflows.
 
